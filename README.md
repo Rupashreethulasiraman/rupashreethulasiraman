@@ -1,60 +1,73 @@
-## Hi there 👋 It's me Rupashree Thulasiraman
+<h1 align="center">Hi 👋, I'm Rupashree Thulasiraman</h1>
+<h3 align="center">Full-Stack Web Developer | Computer Science Engineering Student</h3>
 
-Computer Science Engineering Student
-<br />
--Here's my [portfolio](https://rupa-portfolio.vercel.app/)
--🧑‍💻 I build scalable Full-Stack Web Applications  
-
--🌱 Currently learning DSA & System Design  
--🤝 Open to collaborate on Full-Stack & Open-Source projects  
--🎯 Preparing for Product-Based Company placements  
--💬 Ask me about Web Development & Tech  
--📫 How to reach me:
-<br /> [<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>](rupashreethulasiraman@gmail.com)[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://www.linkedin.com/in/rupashree-nt?utm_source=share_via&utm_content=profile&utm_medium=member_ios)[ <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>](https://www.instagram.com/rupashree_23/)
-
-### 💻 I code in
-
-<p>
-  <img src="https://img.icons8.com/color/48/html-5--v1.png"/>
-  <img src="https://img.icons8.com/color/48/css3.png"/>
-  <img src="https://img.icons8.com/color/48/javascript--v1.png"/>
-  <img src="https://img.icons8.com/color/48/react-native.png"/>
-  <img src="https://img.icons8.com/color/48/redux.png"/>
-  <img src="https://img.icons8.com/color/48/tailwindcss.png"/>
-  <img src="https://img.icons8.com/color/48/firebase.png"/>
-  <img src="https://img.icons8.com/color/48/mysql-logo.png"/>
-  <img src="https://img.icons8.com/color/48/git.png"/>
-  <img src="https://img.icons8.com/color/48/github--v1.png"/>
+<p align="center">
+  <a href="https://rupa-portfolio.vercel.app/">
+    🌐 Portfolio
+  </a>
 </p>
 
-### 🧰 Tools I Use
+---
 
-<p>
-  <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/>
-  <img src="https://img.icons8.com/color/48/git.png"/>
-  <img src="https://img.icons8.com/color/48/github--v1.png"/>
-  <img src="https://img.icons8.com/color/48/figma--v1.png"/>
-  <img src="https://img.icons8.com/color/48/npm.png"/>
-  <img src="https://img.icons8.com/color/48/notion.png"/>
-  <img src="https://img.icons8.com/color/48/google-chrome.png"/>
+## 🚀 About Me
+
+- 🧑‍💻 I build **scalable Full-Stack Web Applications**
+- 🌱 Currently learning **DSA & System Design**
+- 🤝 Open to collaborate on **Full-Stack & Open-Source Projects**
+- 🎯 Preparing for **Product-Based Company placements**
+- 💬 Ask me about **Web Development & Tech**
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="mailto:rupashreethulasiraman@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/rupashree-nt">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/rupashree_23/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
 </p>
 
-### 📈 Coding Stats
+---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rupashreethulasiraman&show_icons=true&theme=dark)
+## 💻 Tech Stack
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Rupashree_NT?theme=dark)](https://leetcode.com/Rupashree_NT/)
-<!--
-**Rupashreethulasiraman/rupashreethulasiraman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,firebase,mysql,git,github" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tools I Use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,figma,npm,notion,chrome" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rupashreethulasiraman&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rupashreethulasiraman&theme=tokyonight" height="170"/>
+</p>
+
+---
+
+## 🧠 LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/Rupashree_NT/">
+    <img src="https://leetcard.jacoblin.cool/Rupashree_NT?theme=dark&font=baloo&ext=contest"/>
+  </a>
+</p>
+
+---
+
+⭐️ From [Rupashreethulasiraman](https://github.com/Rupashreethulasiraman)
