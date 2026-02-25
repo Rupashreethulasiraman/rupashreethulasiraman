@@ -1,6 +1,7 @@
 ## Hi there 👋 It's me Rupashree Thulasiraman
 
 Computer Science Engineering Student
+<br />
 -Here's my [portfolio](https://rupa-portfolio.vercel.app/)
 -🧑‍💻 I build scalable Full-Stack Web Applications  
 
